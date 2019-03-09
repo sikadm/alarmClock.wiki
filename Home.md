@@ -1,6 +1,6 @@
 Welcome to the alarmClock wiki!
 
-In this repository, there is code for a very similar alarm clock.
+In this repository, there is code for a very simple alarm clock.
 
 I considered adding an LCD screen or 7 segment displays but in the interest of cost efficiency, opted against it. If a person wanted to check the time, they would just have to look at their screen (either the computer time or the Serial Monitor), or their phone, or watch or something else. Sorry, business is business.
 
